@@ -1,0 +1,133 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #004e92, #000428);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+/* Container principal */
+form {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  width: 100%;
+  max-width: 500px; /* limite para não ficar exagerado em telas grandes */
+}
+
+label {
+  font-size: 1rem;
+  font-weight: bold;
+  display: block;
+}
+
+/* Caixa de valor */
+#valor {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.1rem;
+  border: 2px solid #00c6ff;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.9);
+  color: #000;
+}
+
+#valor:focus {
+  border-color: #00f0ff;
+  box-shadow: 0 0 8px rgba(0, 240, 255, 0.6);
+}
+
+/* Selects */
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.85);
+  color: #000;
+}
+
+/* Grupo de botões */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px; /* espaço entre botões */
+  margin-top: 10px;
+}
+
+button {
+  flex: 1 1 45%; /* ocupa 45% da linha, adaptável */
+  min-width: 120px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: 0.3s;
+  text-align: center;
+}
+
+/* Botão converter */
+button[type="submit"] {
+  background: #28a745;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #218838;
+}
+
+/* Botão atualizar */
+button[type="button"] {
+  background: #ffc107;
+  color: black;
+}
+
+button[type="button"]:hover {
+  background: #e0a800;
+}
+
+/* Resultados */
+#legenda {
+  font-size: 1.5rem;
+  margin-top: 20px;
+  display: block;
+  text-align: center;
+}
+
+#resultado {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-top: 10px;
+  display: block;
+  text-align: center;
+}

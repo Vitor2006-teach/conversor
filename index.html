@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Conversor de moedas</h1>
+
+    <form>
+      <label>Valor: <input value="1" id="valor" /> </label>
+      <label for="origem">De: </label>
+      <select id="origem">
+        
+      </select>
+
+      <label for="troca">⇄</label>
+
+      <label for="destino"> Para: </label>
+      <select id="destino">
+        
+      </select>
+    </form>
+
+    <button type="submit" id="converter">converter</button>
+    <button type="button" id="atualizar">atualizar cotaçoes</button>
+    <br />
+    <span id="legenda">±</span>
+    <br />
+    <span id="resultado"></span>
+  </body>
+  <script scr="scr/jv/app.js"></script>
+</html>
